@@ -2,17 +2,12 @@
 
 I built this chat app with my team in Web Systems at Michigan. Our first version rendered pages on the server. When we moved to React, I got to work on both sides of the API, from how Flask checks who owns a chat to how the browser loads older messages.
 
+![Relay conversation preview with a formatted MapReduce reply](relay.png)
+
 <p>
   <a href="images/welcome.webp"><img src="images/welcome.webp" alt="Relay home screen" width="49%" /></a>
   <a href="images/signup.png"><img src="images/signup.png" alt="Sign-up form with example details" width="49%" /></a>
 </p>
-
-<details>
-<summary>Conversation view (mockup)</summary>
-
-![Relay conversation layout with a Markdown response and model picker](relay.png)
-
-</details>
 
 ## How it works
 
